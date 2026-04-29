@@ -1,0 +1,4 @@
+{
+  "name": "portfolio",
+  "description": "ClojureScript Portfolio skill — defscene, framework adapters, shadow-cljs :portfolio target, scene organization, UI customization (background/viewport/grid/CSS), tap> REPL usage, and disabling in production."
+}

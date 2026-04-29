@@ -1,0 +1,16 @@
+{
+  "name": "clojure-portfolio-skill",
+  "metadata": {
+    "description": "ClojureScript Portfolio skill for AI coding agents — defscene, adapters (Reagent/React/Replicant/Rum/Dumdom), shadow-cljs :portfolio target, scene organization, UI customization, REPL tap> usage, and production disabling."
+  },
+  "owner": {
+    "name": "stoating"
+  },
+  "plugins": [
+    {
+      "name": "portfolio",
+      "source": "./plugins/portfolio",
+      "description": "ClojureScript Portfolio skill — defscene, framework adapters, shadow-cljs :portfolio target, scene organization, UI customization (background/viewport/grid/CSS), tap> REPL usage, and disabling in production."
+    }
+  ]
+}
